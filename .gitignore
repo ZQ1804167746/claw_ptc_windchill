@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.claude
+
+# 大文件数据
+data/*/*/raw_html/
+data/*/*/images/
+data/*/*/markdown/
+data/*/*/windchill.db
+data/*/*/toc.html

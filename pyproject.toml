@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windchill-mcp"
+version = "0.1.0"
+description = "PTC Windchill 帮助中心 MCP Server + 数据管线"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.12.0",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "requests>=2.31",
+    "pydantic>=2.0",
+    "markdownify>=1.2",
+]
+
+[tool.setuptools]
+packages = ["scripts", "server"]
